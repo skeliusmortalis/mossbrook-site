@@ -1,0 +1,8 @@
+{
+ "supabase_url": "https://dcvhowjosapffkifxhjr.supabase.co",
+ "anon_key": "sb_publishable_Z58lIYuTkLTub_LWRqlPNg_YyBJZqER",
+ "table": "armour_submissions",
+ "accounts": true,
+ "events": true,
+ "errors": true
+}
